@@ -1,1 +1,0 @@
-prediction_id,timestamp,created_at,direction,probability,confidence,threshold_used,signal_generated,close_price,ema_fast,ema_slow,rsi,volume,features_json,model_path,notes
