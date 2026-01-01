@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Datos
+*.csv
+
+# Documentación (si NO quieres subir md)
+*.md
+*.png
