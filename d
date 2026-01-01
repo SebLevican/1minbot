@@ -1,0 +1,17 @@
+[33mcommit 201da1d3c6ea42151d5f3c9b698d86baca553314[m
+Author: roserranolevican@gmail.com <roserranolevican@gmail.com>
+Date:   Thu Jan 1 07:41:45 2026 -0300
+
+    Remove virtualenv from repository
+
+ BTCUSDT1.csv | 2102736 [31m---------------------------------------------------------------------[m
+ 1 file changed, 2102736 deletions(-)
+
+[33mcommit 33c82d54eede8de1e65583c38ef23ffc1f4047a0[m
+Author: roserranolevican@gmail.com <roserranolevican@gmail.com>
+Date:   Thu Jan 1 07:35:06 2026 -0300
+
+    first commit
+
+ BTCUSDT1.csv | 2102736 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ 1 file changed, 2102736 insertions(+)
