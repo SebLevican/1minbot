@@ -8,3 +8,14 @@ __pycache__/
 # Documentación (si NO quieres subir md)
 *.md
 *.png
+
+
+# Virtual environments
+discord/
+.venv/
+venv/
+env/
+
+# Cache
+.cache/
+__pycache__/
