@@ -1,0 +1,5 @@
+timestamp,direction,entry_price,should_trade,confidence,reason,signal_score,logged_at
+2025-12-31 01:03:00,LONG,88279.37,False,0.0000,"error: NaN en: ['range_pct', 'realized_vol_15', 'momentum_3', 'realized_vol_60', 'atr_pct', 'ema15_slope_5', 'volatility_5min', 'ema50_slope_5']",-1000.00,2025-12-30 22:03:12
+2025-12-31 01:13:00,LONG,88288.55,False,0.0000,"error: NaN en: ['range_pct', 'realized_vol_15', 'momentum_3', 'realized_vol_60', 'atr_pct', 'ema15_slope_5', 'volatility_5min', 'ema50_slope_5']",-700.00,2025-12-30 22:13:12
+2025-12-31 10:00:00,SHORT,88660.09,False,0.0000,"error: NaN en: ['rsi_smoothed', 'momentum_3', 'vol_cv_20', 'volatility_10min', 'price_ema12_dist_pct', 'ema100_slope_10', 'choppiness']",-250.00,2025-12-31 07:00:26
+2025-12-31 10:21:00,SHORT,88757.33,False,0.0000,"error: NaN en: ['rsi_smoothed', 'momentum_3', 'vol_cv_20', 'volatility_10min', 'price_ema12_dist_pct', 'ema100_slope_10', 'choppiness']",-600.00,2025-12-31 07:21:25
